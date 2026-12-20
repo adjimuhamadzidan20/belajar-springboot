@@ -1,0 +1,5 @@
+CREATE TABLE books_migration (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(50) NOT NULL,
+    author VARCHAR(50) NOT NULL
+);
